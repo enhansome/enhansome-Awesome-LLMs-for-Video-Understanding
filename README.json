@@ -516,7 +516,7 @@
                         "open_issues": 88,
                         "owner": "DAMO-NLP-SG",
                         "repo": "VideoLLaMA2",
-                        "stars": 1310,
+                        "stars": 1311,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T23:41:16.929Z"
@@ -537,7 +537,7 @@
                         "open_issues": 74,
                         "owner": "OpenGVLab",
                         "repo": "Ask-Anything",
-                        "stars": 3362,
+                        "stars": 3361,
                         "topics": [
                           "big-model",
                           "captioning-videos",
@@ -1134,7 +1134,7 @@
                         "open_issues": 25,
                         "owner": "X-PLUG",
                         "repo": "Youku-mPLUG",
-                        "stars": 313,
+                        "stars": 312,
                         "topics": [
                           "benchmark",
                           "chinese",
@@ -1263,7 +1263,7 @@
                         "open_issues": 5,
                         "owner": "MCG-NJU",
                         "repo": "OneStreamer",
-                        "stars": 252,
+                        "stars": 255,
                         "topics": []
                       },
                       "first_seen": "2026-10-17T17:32:29.374Z"
@@ -1614,7 +1614,7 @@
                         "open_issues": 0,
                         "owner": "MCG-NJU",
                         "repo": "VideoJev",
-                        "stars": 320,
+                        "stars": 321,
                         "topics": []
                       },
                       "first_seen": "2026-10-17T17:32:29.374Z"
@@ -1691,7 +1691,7 @@
                         "open_issues": 74,
                         "owner": "OpenGVLab",
                         "repo": "Ask-Anything",
-                        "stars": 3362,
+                        "stars": 3361,
                         "topics": [
                           "big-model",
                           "captioning-videos",
@@ -2116,7 +2116,7 @@
                         "open_issues": 25,
                         "owner": "X-PLUG",
                         "repo": "Youku-mPLUG",
-                        "stars": 313,
+                        "stars": 312,
                         "topics": [
                           "benchmark",
                           "chinese",
@@ -2318,7 +2318,7 @@
                         "open_issues": 88,
                         "owner": "DAMO-NLP-SG",
                         "repo": "VideoLLaMA2",
-                        "stars": 1310,
+                        "stars": 1311,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T23:41:16.929Z"
@@ -2540,7 +2540,7 @@
                     "open_issues": 74,
                     "owner": "OpenGVLab",
                     "repo": "Ask-Anything",
-                    "stars": 3362,
+                    "stars": 3361,
                     "topics": [
                       "big-model",
                       "captioning-videos",
@@ -2878,7 +2878,7 @@
                 "open_issues": 25,
                 "owner": "X-PLUG",
                 "repo": "Youku-mPLUG",
-                "stars": 313,
+                "stars": 312,
                 "topics": [
                   "benchmark",
                   "chinese",
@@ -3268,7 +3268,7 @@
                     "open_issues": 25,
                     "owner": "X-PLUG",
                     "repo": "Youku-mPLUG",
-                    "stars": 313,
+                    "stars": 312,
                     "topics": [
                       "benchmark",
                       "chinese",
@@ -3490,7 +3490,7 @@
                 "open_issues": 25,
                 "owner": "X-PLUG",
                 "repo": "Youku-mPLUG",
-                "stars": 313,
+                "stars": 312,
                 "topics": [
                   "benchmark",
                   "chinese",
@@ -3544,7 +3544,7 @@
                 "open_issues": 74,
                 "owner": "OpenGVLab",
                 "repo": "Ask-Anything",
-                "stars": 3362,
+                "stars": 3361,
                 "topics": [
                   "big-model",
                   "captioning-videos",
@@ -3604,7 +3604,7 @@
                 "open_issues": 11,
                 "owner": "MME-Benchmarks",
                 "repo": "Video-MME",
-                "stars": 806,
+                "stars": 807,
                 "topics": [
                   "large-language-models",
                   "large-vision-language-models",
@@ -3827,7 +3827,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:56:45.093Z",
+    "last_updated": "2026-11-28T21:53:10.074Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔥🔥🔥 [IEEE TCSVT] Latest Papers, Codes and Datasets on Vid-LLMs.",
@@ -3839,7 +3839,7 @@
       "open_issues": 8,
       "owner": "yoloytang",
       "repo": "Awesome-LLMs-for-Video-Understanding",
-      "stars": 3311,
+      "stars": 3310,
       "topics": []
     },
     "original_repository_sha": "afce397b5ed41056f841d3a83c2783bc8ff1db64",
